@@ -22,12 +22,16 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
           node-version: "20"
           cache: "npm"
-          cache-dependency-path: front-proj/package-lock.json
+          cache-dependency-path: |
+            front-proj/package-lock.json
 
       - name: Install
         working-directory: front-proj
@@ -37,7 +41,6 @@ jobs:
         working-directory: front-proj
         run: npm run build
 
-      # Vite outputs to front-proj/dist by default
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
