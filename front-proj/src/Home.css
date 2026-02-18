@@ -1,0 +1,118 @@
+/* Global Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #eef2f5;
+  color: #333;
+}
+
+/* Container */
+.home-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(to right, #dfefff, #e6f7ff, #ffffff);
+  padding: 30px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.hero-section h1 {
+  font-size: 2.5rem;
+  color: #003366;
+  margin-bottom: 15px;
+}
+
+.hero-section p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Why Choose Us */
+.why-choose-us {
+  background: linear-gradient(to right, #f0f8e2, #f9fbe7, #ffffff);
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.why-choose-us h2 {
+  font-size: 1.75rem;
+  margin-bottom: 15px;
+  color: #33691e;
+}
+
+.why-choose-us li {
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+}
+
+/* Popular Courses */
+.popular-courses {
+  background: linear-gradient(to right, #fff3e0, #ffe0b2, #ffffff);
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.popular-courses h2 {
+  font-size: 1.75rem;
+  color: #e65100;
+  margin-bottom: 10px;
+}
+
+/* Community Section */
+.community {
+  background: linear-gradient(to right, #e0f2f1, #b2dfdb, #ffffff);
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.community h2 {
+  font-size: 1.75rem;
+  color: #00695c;
+  margin-bottom: 10px;
+}
+
+/* Call to Action */
+.cta {
+  background: linear-gradient(to right, #ede7f6, #d1c4e9, #ffffff);
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.cta h2 {
+  font-size: 1.8rem;
+  color: #4a148c;
+  margin-bottom: 15px;
+}
+
+.cta p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.cta button {
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #1e88e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.cta button:hover {
+  background-color: #1565c0;
+}
